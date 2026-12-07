@@ -32,4 +32,4 @@ Since this is currently a static front-end architecture, no build steps or packa
 
 1. Clone the repository:
    ```bash
-   (https://asg72.github.io/youtube-data-api-client/youtube.html)
+   (https://asg72.github.io/youtube-data-api-client/)
